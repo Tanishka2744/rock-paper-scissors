@@ -1,16 +1,54 @@
-# React + Vite
+# 🎮 Rock Paper Scissors Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fun and interactive Rock Paper Scissors game built using React JS.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Choose Rock, Paper, or Scissors.
+- Computer randomly selects a move.
+- Displays Win, Lose, or Draw results.
+- Tracks Player and Computer scores.
+- Reset Game functionality.
+- Modern dark gaming UI.
+- Responsive design.
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React JS
+- JavaScript
+- CSS3
+- Vite
 
-## Expanding the ESLint configuration
+## 🚀 Run Locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Tanishka2744/rock-paper-scissors.git
+   ```
+
+2. Open the project folder:
+   ```bash
+   cd rock-paper-scissors
+   ```
+
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## 📸 Project Preview
+
+Play against the computer and see who wins!
+
+## 👩‍💻 Created By
+
+**Code With Tanishka**
+
+GitHub: [Tanishka2744](https://github.com/Tanishka2744)
+
+Portfolio: [Visit Portfolio](https://tanishka-dev.vercel.app/)
